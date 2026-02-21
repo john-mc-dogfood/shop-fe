@@ -24,14 +24,6 @@ export default async function Home() {
 
   return (
     <div className="min-h-screen bg-zinc-50 dark:bg-zinc-900">
-      <header className="border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950">
-        <div className="max-w-7xl mx-auto px-4 py-6">
-          <h1 className="text-2xl font-semibold text-zinc-900 dark:text-zinc-50">
-            Shop
-          </h1>
-        </div>
-      </header>
-
       <main className="max-w-7xl mx-auto px-4 py-8">
         {products.length === 0 ? (
           <div className="text-center py-12">
